@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-quicksand antialiased text-[#e1eeeb] min-h-screen m-0;
+    background: radial-gradient(#303b37, #1a1f1d);
+  }
+}
