@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelia</title>
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <section class="hero" id="home">
+      <div class="navbar">
+        <div class="logo">
+          <h3>AURELIA RESTAURANT</h3>
+        </div>
+
+        <div class="nav-links">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About Us</a>
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+        </div>
+      </div>
+
+      <div class="title">
+        <h1>WELCOME TO OUR AURELIA</h1>
+        <h3>
+          Experience a culinary journey that delights the senses and ignites
+          your passion for fine dinning.
+        </h3>
+
+        <button id="book-now">Book Now</button>
+      </div>
+    </section>
+
+    <section class="slide-show" id="about">
+      <div class="slide-show-content">
+        <div class="slides">
+          <div class="slide">
+            <img
+              class="slide-image"
+              src="images/atmosphere.jpg"
+              alt="image #1"
+            />
+            <div class="image-text displayText">
+              <h2>Elegant Atmosphere</h2>
+              <p>
+                Step into a world of sophistication where every detail is
+                crafted to enhance your dining experience, from the ambient
+                lighting to the exquisite decor.
+              </p>
+            </div>
+
+            <button class="view-menu-btn">Explore Ambiance</button>
+          </div>
+
+          <div class="slide">
+            <img class="slide-image" src="images/plate.jpg" alt="image #2" />
+            <div class="image-text">
+              <h2>Unique Culinary Creations</h2>
+              <p>
+                Indulge in dishes that are not only delicious but also a feast
+                for the eyes, showcasing the artistry of our talented chefs.
+              </p>
+            </div>
+
+            <button class="view-menu-btn">View Menu</button>
+          </div>
+
+          <div class="slide">
+            <img class="slide-image" src="images/service.jpg" alt="image #3" />
+            <div class="image-text">
+              <h2>Exceptional Service</h2>
+              <p>
+                Our dedicated staff is committed to providing you with
+                impeccable service, ensuring that your visit is nothing short of
+                extraordinary.
+              </p>
+            </div>
+
+            <button class="view-menu-btn">Meet Our Team</button>
+          </div>
+        </div>
+
+        <button class="prev" onclick="prevSlide()">
+          <img src="images/prev.png" />
+        </button>
+        <button class="next" onclick="nextSlide()">
+          <img src="images/next.png" />
+        </button>
+
+        <div class="dots">
+          <button class="dot" onclick="dotSlide(0)">
+            <img src="images/dot.png" />
+          </button>
+          <button class="dot" onclick="dotSlide(1)">
+            <img src="images/dot.png" />
+          </button>
+          <button class="dot" onclick="dotSlide(2)">
+            <img src="images/dot.png" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <div class="content">
+        <div class="plate">
+          <img src="images/risotto.jpg" />
+
+          <div class="description">
+            <h2>Gourmet Truffle Risotto</h2>
+            <p>
+              A creamy risotto infused with rich truffle oil and topped with
+              freshly shaved truffles, delivering an unforgettable taste.
+            </p>
+          </div>
+        </div>
+
+        <div class="plate">
+          <img src="images/salmon.jpg" />
+
+          <div class="description">
+            <h2>Grilled Salmon with Citrus Glaze</h2>
+            <p>
+              Succulent salmon fillet grilled to perfection and drizzled with a
+              zesty citrus glaze, served on a bed of seasonal vegetables.
+            </p>
+          </div>
+        </div>
+
+        <div class="plate">
+          <img src="images/chocolate.jpg" />
+
+          <div class="description">
+            <h2>Decadent Chocolate Fondant</h2>
+            <p>
+              Indulge in our molten chocolate cake, served warm with a side of
+              vanilla bean ice cream for the perfect sweet ending.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <div class="rev-title">
+        <h2>WHAT OUR GUESTS SAY</h2>
+        <h4>
+          Hear from our delighted diners who have experienced the magic of our
+          restaurant.
+        </h4>
+      </div>
+
+      <div class="rev-content">
+        <div class="comments">
+          <img src="images/food (2).jpg" />
+          <div class="desc">
+            <h4>A Culinary Delight!</h4>
+            <p>
+              The food was exquisite and the ambiance was perfect for our
+              anniversary. We will definitely be back!
+            </p>
+
+            <button class="comm-btn">Read More</button>
+          </div>
+        </div>
+
+        <div class="comments">
+          <img src="images/menu.jpg" />
+          <div class="desc">
+            <h4>Unforgettable Evening</h4>
+            <p>
+              From the moment we walked in, we felt welcomed. The service was
+              impeccable, and every dish was a masterpiece!
+            </p>
+
+            <button class="comm-btn">Read More</button>
+          </div>
+        </div>
+
+        <div class="comments">
+          <img src="images/window.jpg " />
+          <div class="desc">
+            <h4>A Hidden Gem</h4>
+            <p>
+              This restaurant exceeded our expectations in every way. Amazing
+              food and atmosphere. Highly recommend!
+            </p>
+
+            <button class="comm-btn">Read More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="home.js"></script>
+  </body>
+</html>
