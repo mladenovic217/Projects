@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #08457a 0%, #0a6c71 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.main {
+  background: rgba(255, 255, 255, 0.2);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 3rem;
+  border-radius: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+.main:hover {
+  transform: scale(1.02);
+}
+.main h1 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 2rem;
+}
+.title #sun-img {
+  width: 80px;
+  filter: drop-shadow(0 0 10px gold);
+}
+.title h2 {
+  font-size: 4rem;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.values {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.values .value {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background 0.3s;
+}
+.values .value:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.values .value h6 {
+  font-size: 1.1rem;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+.input {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 450px;
+}
+.input #user-input {
+  flex: 1;
+  padding: 15px 20px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  background: #ffffff;
+  font-size: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.input #user-input::-moz-placeholder {
+  color: #aaa;
+}
+.input #user-input::placeholder {
+  color: #aaa;
+}
+.input #btn {
+  padding: 15px 25px;
+  border-radius: 15px;
+  border: none;
+  background: #333;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.input #btn:hover {
+  background: #000;
+  transform: translateY(-2px);
+}
+.input #btn:active {
+  transform: translateY(0);
+}/*# sourceMappingURL=main.css.map */
